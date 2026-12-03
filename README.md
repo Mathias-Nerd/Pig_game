@@ -38,9 +38,3 @@ An interactive two-player browser dice game built with **HTML5**, **CSS3**, and 
    
 ---
 
-### **2. Quick Wins You Can Do Right on That Page**
-* **Edit `README.md` directly on GitHub:** Tap the **pencil icon** on the `README` card right below the file list in your screenshot to paste the updated README immediately without needing to pull/push first[span_11](start_span)[span_11](end_span).
-* **Turn on GitHub Pages:** Tap **Settings** in the top repo bar (visible in your screenshot) → **Pages** → set **Source** to **Deploy from a branch**, pick `main` and `/ (root)`, and save[span_12](start_span)[span_12](end_span). That gives you a live URL (`[https://mathias-nerd.github.io/Pig_game/](https://mathias-nerd.github.io/Pig_game/)`) to put in your LinkedIn **Featured** and **Projects** sections.
-* **Add GitHub Topics:** Tap the **gear icon** next to **About** on the right panel to add tags like `javascript`, `html5`, `css3`, `dom-manipulation`, and `game` so your repo is easier to discover[span_13](start_span)[span_13](end_span).
-
-Would you like to move on to the `README.md` for your next repository (`Guess My Number`, `Modal Window`, `Move It`, or `D.ACE CONCEPT`) next?
