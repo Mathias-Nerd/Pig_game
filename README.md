@@ -1,25 +1,25 @@
 # Pig_game — Two-Player Turn-Based Dice Game
 
-An interactive two-player browser dice game built with **HTML5**, **CSS3**, and **Vanilla JavaScript (ES6+)** featuring turn-switching mechanics, cumulative round scoring, dynamic dice rendering (`dice-1.png`–`dice-6.png`), and win-state locking[span_2](start_span)[span_2](end_span).
+An interactive two-player browser dice game built with **HTML5**, **CSS3**, and **Vanilla JavaScript (ES6+)** featuring turn-switching mechanics, cumulative round scoring, dynamic dice rendering (`dice-1.png`–`dice-6.png`), and win-state locking
 
 ## Logic & Flowchart
-![Pig Game Flowchart](./pig-game-flowchart.png)[span_3](start_span)[span_3](end_span)
+![Pig Game Flowchart](./pig-game-flowchart.png)
 
 ## Overview & Gameplay Rules
 - Two players compete to reach the target winning score (**100 points**) first.
-- Clicking **Roll Dice** generates a random roll (`1`–`6`) and updates the active dice image (`dice-1.png` through `dice-6.png`)[span_4](start_span)[span_4](end_span):
+- Clicking **Roll Dice** generates a random roll (`1`–`6`) and updates the active dice image (`dice-1.png` through `dice-6.png`)
   - Rolling `2`–`6` adds the roll to the active player's **Current** score.
   - Rolling `1` resets the active player's **Current** score to `0` and switches the active turn to the opponent.
 - Clicking **Hold** adds the **Current** score to the active player's total score, checks for a win condition, and either locks the game state in a win or passes the turn.
 - Clicking **New Game** resets scores, active player state, dice visibility, and win styling for a fresh match.
 
 ## Project Architecture
-- `index.html`: Structures the two-player score panels, total and current score readouts, dice image element, and **New Game**, **Roll Dice**, and **Hold** buttons[span_5](start_span)[span_5](end_span).
-- `style.css`: Styles the split layout, active player highlight, winning state, and button controls[span_6](start_span)[span_6](end_span).
-- `script.js`: Handles application state (`scores`, `currentScore`, `activePlayer`, and `playing`), DOM updates, dice image swapping, turn switching, and win-state locking[span_7](start_span)[span_7](end_span).
-- `dice-1.png` – `dice-6.png`: Dice face image assets rendered dynamically during gameplay[span_8](start_span)[span_8](end_span).
-- `pig-game-flowchart.png`: Visual flow diagram of game rules, turn transitions, and state updates[span_9](start_span)[span_9](end_span).
-- `.prettierrc`: Code formatting configuration for consistent styling across project files[span_10](start_span)[span_10](end_span).
+- `index.html`: Structures the two-player score panels, total and current score readouts, dice image element, and **New Game**, **Roll Dice**, and **Hold** buttons
+- `style.css`: Styles the split layout, active player highlight, winning state, and button controls
+- `script.js`: Handles application state (`scores`, `currentScore`, `activePlayer`, and `playing`), DOM updates, dice image swapping, turn switching, and win-state locking
+- `dice-1.png` – `dice-6.png`: Dice face image assets rendered dynamically during gameplay
+- `pig-game-flowchart.png`: Visual flow diagram of game rules, turn transitions, and state updates
+- `.prettierrc`: Code formatting configuration for consistent styling across project files
 
 ## Accessibility Considerations
 - **Semantic Interactive Controls:** Uses `<button>` elements for **New Game**, **Roll Dice**, and **Hold** so actions are reachable via keyboard (`Tab`) and activated with `Enter` or `Space`.
